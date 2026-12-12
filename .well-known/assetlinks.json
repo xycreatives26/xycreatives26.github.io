@@ -1,8 +1,13 @@
-[{
-      "relation": ["delegate_permission/common.handle_all_urls"],
-      "target": {
-        "namespace": "android_app",
-        "package_name": "io.github.xycreatives26.gubat",
-        "sha256_cert_fingerprints": ["61:10:36:B4:98:C5:D8:56:0C:4C:35:42:74:26:01:2C:5B:BB:2F:E9:DC:DD:6A:CF:D1:54:7C:58:5F:6B:68:01"]
-      }
-    }]
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.xycreatives26.gubat",
+      "sha256_cert_fingerprints": [
+        "16:E5:A3:B7:F9:B7:72:62:CD:AB:CF:15:29:74:A2:B3:69:5B:97:20:81:BC:66:A2:AE:AB:DD:6E:42:7C:76:75",
+        "61:10:36:B4:98:C5:D8:56:0C:4C:35:42:74:26:01:2C:5B:BB:2F:E9:DC:DD:6A:CF:D1:54:7C:58:5F:6B:68:01"
+      ]
+    }
+  }
+]
