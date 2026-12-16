@@ -9,5 +9,15 @@
         "61:10:36:B4:98:C5:D8:56:0C:4C:35:42:74:26:01:2C:5B:BB:2F:E9:DC:DD:6A:CF:D1:54:7C:58:5F:6B:68:01"
       ]
     }
+  },  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.xycreatives.simkimika",
+      "sha256_cert_fingerprints": [
+        "D4:6D:CB:D1:01:B1:59:8D:50:62:BB:DE:5E:B7:30:72:01:4B:CF:81:F3:12:C3:8F:95:EC:BC:81:20:55:1C:6F",
+        "39:4C:D9:2F:1B:81:A7:8B:B5:FC:DE:A8:7F:A9:FE:35:90:C6:48:D6:CE:DA:01:60:C5:F4:A8:BC:40:40:21:30"
+      ]
+    }
   }
 ]
